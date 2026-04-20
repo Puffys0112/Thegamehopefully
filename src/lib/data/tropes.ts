@@ -1,0 +1,173 @@
+export interface TropeDefinition {
+  id: string;
+  name: string;
+  description: string;
+  act1Hook: string;
+  act2Pivot: string;
+  act3Stakes: string;
+}
+
+export const TROPES: TropeDefinition[] = [
+  {
+    id: "enemies_to_lovers",
+    name: "Enemies to Lovers",
+    description: "You can't stand them. The tension is unbearable. Then it shifts.",
+    act1Hook: "Antagonism crackles between you — every interaction is a battle.",
+    act2Pivot: "A forced alliance reveals who they really are.",
+    act3Stakes: "Love vs. survival. You can't have both. Or can you?",
+  },
+  {
+    id: "forced_proximity",
+    name: "Forced Proximity",
+    description: "Trapped together. No escape. Walls come down.",
+    act1Hook: "Circumstance chains you together. Neither of you asked for this.",
+    act2Pivot: "The walls start coming down when pretense becomes too exhausting.",
+    act3Stakes: "When the trap opens, do you choose to stay?",
+  },
+  {
+    id: "fake_dating",
+    name: "Fake Dating",
+    description: "A lie that starts feeling too real.",
+    act1Hook: "An arrangement. Mutually beneficial. Strictly professional.",
+    act2Pivot: "The performance becomes harder to tell from the truth.",
+    act3Stakes: "Someone has to say it first. Neither wants to be wrong.",
+  },
+  {
+    id: "friends_to_lovers",
+    name: "Friends to Lovers",
+    description: "The slowest burn. The highest stakes. You could lose everything.",
+    act1Hook: "You've always known them. You never looked at them like this before.",
+    act2Pivot: "Something shifts. You can't unshift it.",
+    act3Stakes: "Say it and risk the friendship. Stay silent and lose them another way.",
+  },
+  {
+    id: "second_chance",
+    name: "Second Chance Romance",
+    description: "History. Baggage. Unfinished business.",
+    act1Hook: "They're back. Five years of silence ended by a chance encounter.",
+    act2Pivot: "Old wounds reopened. Old reasons questioned.",
+    act3Stakes: "Different people. Same pull. One choice.",
+  },
+  {
+    id: "strangers_to_lovers",
+    name: "Strangers to Lovers",
+    description: "No past. No expectations. Just pure chemistry and discovery.",
+    act1Hook: "A stranger. No history, no context — just this moment.",
+    act2Pivot: "Layers peel back. The stranger becomes someone irreplaceable.",
+    act3Stakes: "Real life is waiting. So are you.",
+  },
+  {
+    id: "forbidden_love",
+    name: "Forbidden Love",
+    description: "Someone or something stands between you. You keep choosing each other anyway.",
+    act1Hook: "You're not supposed to want this. You want it anyway.",
+    act2Pivot: "Every rule broken together binds you closer.",
+    act3Stakes: "The world says no. What do you say?",
+  },
+  {
+    id: "arranged_marriage",
+    name: "Arranged / Forced Marriage",
+    description: "You didn't choose this. But maybe you're starting to want it.",
+    act1Hook: "An arrangement neither of you agreed to.",
+    act2Pivot: "Proximity breeds understanding. Understanding breeds something more dangerous.",
+    act3Stakes: "You were forced together. Staying is a choice.",
+  },
+  {
+    id: "love_triangle",
+    name: "Love Triangle",
+    description: "Two people. One heart. Someone loses.",
+    act1Hook: "Two options. Both real. The comparison is agony.",
+    act2Pivot: "A choice is forced. Feelings clarify under pressure.",
+    act3Stakes: "Someone loses. You have to live with that.",
+  },
+  {
+    id: "rivals_to_lovers",
+    name: "Rivals to Lovers",
+    description: "The competition was supposed to stay professional.",
+    act1Hook: "The scoreboard is public. The attraction is not.",
+    act2Pivot: "Competing for the same thing makes you see them clearly.",
+    act3Stakes: "Win or them. You can't have both. Or maybe you can.",
+  },
+  {
+    id: "bodyguard_romance",
+    name: "Bodyguard Romance",
+    description: "Their job is to protect you. Not fall for you.",
+    act1Hook: "Professional distance. Duty first. Eyes forward.",
+    act2Pivot: "The threat gets personal. So does the protection.",
+    act3Stakes: "Love is a liability in their world. They chose it anyway.",
+  },
+  {
+    id: "redemption_arc",
+    name: "Redemption Arc",
+    description: "They're not good. But they're trying. For you.",
+    act1Hook: "They did something terrible. They're not hiding it.",
+    act2Pivot: "Every step toward redemption is witnessed by you.",
+    act3Stakes: "Can a person change? Do you believe them?",
+  },
+  {
+    id: "one_night_to_more",
+    name: "One Night Stand to More",
+    description: "It was supposed to be one night.",
+    act1Hook: "No strings. No names if you don't want them. Just tonight.",
+    act2Pivot: "One night wasn't enough for either of you.",
+    act3Stakes: "Admit it or lose it.",
+  },
+  {
+    id: "they_fall_first",
+    name: "He / She Falls First",
+    description: "They're gone for you. You have no idea. Yet.",
+    act1Hook: "They know. You don't. The gap is exquisite torture.",
+    act2Pivot: "The signs become impossible to miss.",
+    act3Stakes: "You finally see it. Now what do you do?",
+  },
+  {
+    id: "slow_burn",
+    name: "Slow Burn",
+    description: "Nothing happens fast. Everything matters.",
+    act1Hook: "A look. A word. A silence. That's all — and it's everything.",
+    act2Pivot: "Every interaction weighted, every glance analyzed.",
+    act3Stakes: "The wait is over. Was it worth it?",
+  },
+  {
+    id: "grumpy_sunshine",
+    name: "Grumpy × Sunshine",
+    description: "Opposites. Friction. Inevitability.",
+    act1Hook: "They are allergic to your optimism. You find this delightful.",
+    act2Pivot: "Your warmth cracks something they kept carefully frozen.",
+    act3Stakes: "They're not who they performed. Neither, it turns out, are you.",
+  },
+  {
+    id: "secret_identity",
+    name: "Secret Identity",
+    description: "They're not who they say they are. The truth will change everything.",
+    act1Hook: "The person in front of you is a careful construction.",
+    act2Pivot: "The mask slips. Once. Then more.",
+    act3Stakes: "You fell for someone who doesn't fully exist. Who are you choosing now?",
+  },
+  {
+    id: "touch_her_and_die",
+    name: "Touch Her / Him and Die",
+    description: "They're possessive, protective, unhinged about you. In the best way.",
+    act1Hook: "Their attention is total. Unsettling. Magnetic.",
+    act2Pivot: "The protectiveness has a reason. The reason breaks your heart open.",
+    act3Stakes: "Being someone's entire world. Is that beautiful or terrifying?",
+  },
+  {
+    id: "who_did_this_to_you",
+    name: "Who Did This to You",
+    description: "They find out someone hurt you. They become terrifying.",
+    act1Hook: "Something slips. A flinch, a scar, a silence.",
+    act2Pivot: "They ask. You tell them. Their expression changes.",
+    act3Stakes: "Rage as love. Protection as possession. The line is thin.",
+  },
+  {
+    id: "one_bed",
+    name: "There Was Only One Bed",
+    description: "A classic. No explanation needed.",
+    act1Hook: "The accommodation situation is, to put it lightly, inadequate.",
+    act2Pivot: "Proximity enforced. Pretense abandoned.",
+    act3Stakes: "Morning comes. You both have to decide what last night meant.",
+  },
+];
+
+export const getTrope = (id: string) => TROPES.find((t) => t.id === id);
